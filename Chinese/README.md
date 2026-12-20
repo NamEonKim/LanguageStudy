@@ -1,26 +1,15 @@
-# 중국어 학습 계획
+# Chinese Study Plan
 
-중국어 자료를 모으고 실제 의사소통 능력을 단계적으로 키웁니다. [English version](README.en.md)
+Build Chinese communication skills progressively through the internationally established HSK level structure. [한국어](README.ko.md) · [Repository home](../README.md)
 
-## 목표와 기준
+## Target and levels
 
-- HSK 6급을 개인 목표로 삼습니다.
-- 말하기 능력을 별도로 평가할 필요가 있으면 HSKK 고급을 함께 준비합니다.
-- HSK와 HSKK의 인정 여부 및 필요한 급수는 기관과 목적에 따라 다르므로 제출 전에 공식 요건을 확인하세요.
+HSK 6 is the high personal target; HSK1 through HSK6 organize a progression for study. HSK recognition and required levels vary by institution and purpose, so check the relevant institution's official requirements.
 
-## 학습 계획
+- [HSK1](HSK/HSK1/README.md) · [HSK2](HSK/HSK2/README.md) · [HSK3](HSK/HSK3/README.md) · [HSK4](HSK/HSK4/README.md) · [HSK5](HSK/HSK5/README.md) · [HSK6](HSK/HSK6/README.md)
+- [HSK overview](HSK/README.md)
 
-- **어휘:** 한자와 단어를 성조, 발음, 문맥과 연결해 익힙니다.
-- **문법:** 어순과 핵심 문형을 익혀 말하기와 쓰기에 적용합니다.
-- **듣기:** 다양한 화자의 표준 중국어를 듣고 핵심과 세부 내용을 파악합니다.
-- **읽기:** 단계별 글을 읽으며 한자 인식, 어휘, 독해 속도를 높입니다.
-- **쓰기:** 문장과 글을 쓰며 어휘 선택, 문법, 문장 연결을 연습합니다.
-- **말하기:** 발음과 성조를 다듬고 일상 주제와 의견을 중국어로 설명합니다.
-- **시험 준비:** HSK 목표 급수의 공식 자료를 활용하고, 말하기 평가가 목표에 맞으면 HSKK를 추가합니다.
+## Official resources
 
-## 공식 자료
-
-- [HSK 공식 안내](https://www.chinesetest.cn/HSK)
-- [HSKK 공식 안내](https://www.chinesetest.cn/HSKK)
-
-시험 급수는 개인 학습 목표이며 모두에게 적용되는 최소 기준이나 보편적인 입학·취업 요건이 아닙니다. 해당 기관의 공식 안내에서 시험 종류와 점수 요건을 확인하세요.
+- [Official HSK information](https://www.chinesetest.cn/HSK)
+- [Official HSKK information](https://www.chinesetest.cn/HSKK)

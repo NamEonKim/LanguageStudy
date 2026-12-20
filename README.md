@@ -4,9 +4,9 @@
 
 ## 학습 목표
 
-- **영어:** IELTS Overall 8.0을 목표로 하고, CEFR C1을 숙련도 참고 기준으로 삼습니다.
-- **일본어:** JLPT N2를 중간 목표로, JLPT N1을 장기 목표로 합니다. JLPT는 공인된 일본어 시험이 필요한 경우 활용할 수 있는 실용적인 국제 표준입니다.
-- **중국어:** HSK 6급을 목표로 하며, 말하기 평가가 필요하면 HSKK 고급을 함께 준비합니다.
+- **영어:** IELTS Overall 8.0과 Listening, Reading, Writing, Speaking 각 8.0을 목표로 합니다.
+- **일본어:** 국제 표준 구조에 따라 JLPT N1을 목표로 단계별 학습 자료를 정리합니다.
+- **중국어:** 국제 표준 구조에 따라 HSK 6급을 높은 목표로 단계별 학습 자료를 정리합니다.
 
 이 목표는 개인 학습 목표이며 모두에게 적용되는 최소 점수나 입학·취업 요건이 아닙니다. CEFR은 언어 숙련도 기술 기준이지 시험 자체가 아니며, IELTS·JLPT·HSK·HSKK의 인정 여부와 필요한 점수는 기관과 목적에 따라 다릅니다. 제출 전에 해당 기관의 공식 요건을 확인하세요.
 
@@ -20,8 +20,8 @@
 
 ## 폴더와 언어별 학습 계획
 
-각 언어 폴더에는 한국어 README와 영어 `README.en.md`가 있습니다. 각 문서에서 어휘, 문법, 듣기, 읽기, 쓰기, 말하기 학습 계획과 해당 언어의 공식 시험 자료를 확인할 수 있습니다.
+각 언어에는 한국어와 영어 안내가 있으며 시험별·영역별 또는 급수별로 계층화되어 있습니다. 공식 시험의 인정 여부와 점수·급수 요건은 기관마다 다르므로 반드시 해당 기관에 확인하세요.
 
-- [영어 학습 계획 (한국어)](English/README.md) · [English](English/README.en.md)
-- [일본어 학습 계획 (한국어)](Japanese/README.md) · [English](Japanese/README.en.md)
-- [중국어 학습 계획 (한국어)](Chinese/README.md) · [English](Chinese/README.en.md)
+- [영어 IELTS 학습 계획](English/README.md) · [한국어](English/README.ko.md)
+- [일본어 JLPT 학습 계획](Japanese/README.md) · [한국어](Japanese/README.ko.md)
+- [중국어 HSK 학습 계획](Chinese/README.md) · [한국어](Chinese/README.ko.md)

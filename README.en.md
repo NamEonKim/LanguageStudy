@@ -10,6 +10,18 @@ A repository for studying English, Japanese, and Chinese with reference to inter
 
 These are personal study goals, not universal minimum scores or admissions or employment requirements. CEFR is a proficiency framework, not an exam, and acceptance of IELTS, JLPT, HSK, or HSKK and required scores vary by institution and purpose. Check the relevant institution's official requirements before submitting a result.
 
+## Starting point
+
+- **English is intermediate to advanced:** Skip alphabet and beginner grammar lessons. Diagnose the weakest skills, then use authentic material, deliberate practice, feedback, and progressively timed IELTS tasks to improve precision and performance.
+- **Japanese and Chinese are absolute beginner languages:** Do not start with exam papers. Build script and pronunciation foundations, use comprehensible beginner input and spaced retrieval, add guided output, and move toward JLPT/HSK-style tasks only as the relevant foundations become comfortable.
+- A repeatable baseline is 30–45 minutes a day, five days a week: combine reading or listening input, active recall, a short writing or speaking task, and error review. Use a weekly check to choose one specific next target.
+
+## Four-skill plans
+
+- [English IELTS plan](English/README.md): intermediate-to-advanced diagnosis, authentic material, feedback, and timed practice
+- [Japanese four-skill plan](Japanese/README.md): start from zero with kana and pronunciation
+- [Chinese four-skill plan](Chinese/README.md): start from zero with pinyin, tones, and characters
+
 ## Official resources
 
 - [Official IELTS scoring information](https://ielts.org/for-organisations/ielts-scoring-in-detail)

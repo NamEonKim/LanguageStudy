@@ -1,25 +1,21 @@
-# 영어 학습 계획
+# English Study Plan
 
-영어 자료를 모으고 실제 의사소통 능력을 균형 있게 키웁니다. [English version](README.en.md)
+Build balanced English communication skills through a structured IELTS plan. [한국어](README.ko.md) · [Repository home](../README.md)
 
-## 목표와 기준
+## Target
 
-- IELTS Overall 8.0을 개인 목표로 삼습니다.
-- CEFR C1은 전반적인 숙련도를 설명하고 학습 방향을 정하는 참고 기준으로 사용합니다. CEFR은 시험이 아닙니다.
-- IELTS는 국제적으로 널리 사용되는 영어 시험이지만, 인정 여부와 요구 점수는 기관 및 목적에 따라 다릅니다. 지원 전에 해당 기관의 공식 요건을 확인하세요.
+The personal target is IELTS Overall 8.0, with 8.0 in each of Listening, Reading, Writing, and Speaking. IELTS acceptance and score requirements vary by institution and purpose; check the relevant institution's official requirements.
 
-## 학습 계획
+## IELTS skills
 
-- **어휘:** 주제별 어휘와 연어를 익히고 문맥 속에서 복습합니다.
-- **문법:** 문장 구조를 익히고 말하기와 쓰기에서 정확하게 사용합니다.
-- **듣기:** 다양한 억양의 영어를 듣고 핵심 내용과 세부 정보를 파악합니다.
-- **읽기:** 기사와 논픽션을 읽으며 속도, 추론, 어휘를 함께 연습합니다.
-- **쓰기:** 목적에 맞게 명확하고 일관된 글을 쓰고 피드백을 반영합니다.
-- **말하기:** 생각을 유창하고 자연스럽게 설명하며 발음과 상호작용을 연습합니다.
+- [Listening](IELTS/listening/README.md)
+- [Reading](IELTS/reading/README.md)
+- [Writing](IELTS/writing/README.md)
+- [Speaking](IELTS/speaking/README.md)
 
-## 공식 자료
+See the [IELTS overview](IELTS/README.md). CEFR C1 may be used as a proficiency reference, but CEFR is a framework, not an exam, and score equivalencies do not replace institutional policy.
 
-- [IELTS 공식 채점 안내](https://ielts.org/for-organisations/ielts-scoring-in-detail)
-- [유럽평의회 CEFR 안내](https://www.coe.int/en/web/common-european-framework-reference-languages)
+## Official resources
 
-IELTS 점수와 CEFR 수준의 대응은 참고용이며, 특정 기관의 공식 환산 기준을 대신하지 않습니다.
+- [Official IELTS scoring information](https://ielts.org/for-organisations/ielts-scoring-in-detail)
+- [Council of Europe CEFR information](https://www.coe.int/en/web/common-european-framework-reference-languages)

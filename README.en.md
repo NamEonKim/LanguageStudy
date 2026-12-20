@@ -4,9 +4,9 @@ A repository for studying English, Japanese, and Chinese with reference to inter
 
 ## Study goals
 
-- **English:** Aim for IELTS Overall 8.0, using CEFR C1 as a proficiency reference.
-- **Japanese:** Set JLPT N2 as an intermediate goal and JLPT N1 as a long-term goal. Where a recognized Japanese proficiency exam is required, the JLPT is the practical international standard.
-- **Chinese:** Aim for HSK Level 6 and add HSKK Advanced when a speaking assessment is relevant.
+- **English:** Aim for IELTS Overall 8.0 and 8.0 in Listening, Reading, Writing, and Speaking.
+- **Japanese:** Organize study progressively around JLPT N1 using the international-standard structure.
+- **Chinese:** Organize study progressively around the high target of HSK 6 using the international-standard structure.
 
 These are personal study goals, not universal minimum scores or admissions or employment requirements. CEFR is a proficiency framework, not an exam, and acceptance of IELTS, JLPT, HSK, or HSKK and required scores vary by institution and purpose. Check the relevant institution's official requirements before submitting a result.
 
@@ -20,8 +20,8 @@ These are personal study goals, not universal minimum scores or admissions or em
 
 ## Folders and language study plans
 
-Each language folder has a Korean README and an English `README.en.md`. Both versions provide study plans for vocabulary, grammar, listening, reading, writing, and speaking, along with official exam resources for that language.
+Each language has bilingual study guides organized by exam and by skill or level. Acceptance and score or level requirements vary by institution; check the relevant institution's official requirements.
 
-- [English study plan (한국어)](English/README.md) · [English](English/README.en.md)
-- [Japanese study plan (한국어)](Japanese/README.md) · [English](Japanese/README.en.md)
-- [Chinese study plan (한국어)](Chinese/README.md) · [English](Chinese/README.en.md)
+- [English IELTS study plan](English/README.md) · [한국어](English/README.ko.md)
+- [Japanese JLPT study plan](Japanese/README.md) · [한국어](Japanese/README.ko.md)
+- [Chinese HSK study plan](Chinese/README.md) · [한국어](Chinese/README.ko.md)

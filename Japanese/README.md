@@ -1,25 +1,14 @@
-# 일본어 학습 계획
+# Japanese Study Plan
 
-일본어 자료를 모으고 실제 의사소통 능력을 단계적으로 키웁니다. [English version](README.en.md)
+Build Japanese communication skills progressively through the internationally established JLPT level structure. [한국어](README.ko.md) · [Repository home](../README.md)
 
-## 목표와 기준
+## Target and levels
 
-- JLPT N2를 중간 목표로, JLPT N1을 장기 목표로 합니다.
-- 공인된 일본어 숙련도 시험이 필요한 경우 JLPT는 실용적인 국제 표준입니다.
-- JLPT 인정 여부와 필요한 급수는 기관과 목적에 따라 다르므로 제출 전에 공식 요건을 확인하세요.
+The long-term personal target is JLPT N1; levels N5 through N1 provide a progression for organizing study. JLPT recognition and required levels vary by institution and purpose, so check the relevant institution's official requirements.
 
-## 학습 계획
+- [N5](JLPT/N5/README.md) · [N4](JLPT/N4/README.md) · [N3](JLPT/N3/README.md) · [N2](JLPT/N2/README.md) · [N1](JLPT/N1/README.md)
+- [JLPT overview](JLPT/README.md)
 
-- **어휘:** 한자, 단어, 표현을 문맥과 함께 익히고 반복 복습합니다.
-- **문법:** 초급부터 고급 문형까지 단계적으로 익혀 실제 문장에 적용합니다.
-- **듣기:** 일상 대화와 뉴스 등 다양한 속도와 상황의 일본어를 듣습니다.
-- **읽기:** 안내문, 기사, 에세이 등 여러 유형의 글을 읽으며 독해력을 높입니다.
-- **쓰기:** 문장과 짧은 글을 쓰고 문법, 어휘, 자연스러운 표현을 점검합니다.
-- **말하기:** 일상 주제와 의견을 일본어로 설명하고 대화를 이어가는 연습을 합니다.
-- **시험 준비:** 목표 급수의 공식 출제 영역과 샘플 문제를 확인해 어휘·문법·독해·청해를 연습합니다.
+## Official resource
 
-## 공식 자료
-
-- [JLPT 공식 안내](https://www.jlpt.jp/e/)
-
-JLPT 급수는 개인 학습 목표이지 모두에게 적용되는 최소 기준이나 보편적인 입학·취업 요건이 아닙니다. 특정 기관에서 요구하는 경우 해당 기관의 공식 안내를 확인하세요.
+- [Official JLPT information](https://www.jlpt.jp/e/)
